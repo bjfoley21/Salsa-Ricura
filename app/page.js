@@ -6,6 +6,7 @@ export default function Page() {
       <div className="success-wrapper">
         <div className="schedule-head">
           <h2 className="title centered-title">CLASS SCHEDULE</h2>
+          <p>classes start September 9th</p>
         </div>
         <div className="schedule">
           <div>

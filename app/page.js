@@ -22,7 +22,7 @@ export default function Page() {
             <br />
             <h3 className="title"> Prices</h3>
             <a href='https://www.mindbodyonline.com/explore/locations/salsa-ricura'>
-            <p>Drop-In: $20</p> 
+            <p>Drop-In: $23</p> 
             </a>
             <a href='https://www.mindbodyonline.com/explore/locations/salsa-ricura'>
             <p>5-Week Session: $85</p>
@@ -31,7 +31,7 @@ export default function Page() {
             <p>10-Week Session: $130</p>
             </a>
             <a href='https://www.mindbodyonline.com/explore/locations/salsa-ricura'>
-            <p>New Student 10-Week Session: $90</p>
+            <p>New Student 10-Week Session: $110</p>
             </a>
             <a href='https://www.mindbodyonline.com/explore/locations/salsa-ricura'>
             <p>1-hr private (one students): $60</p>

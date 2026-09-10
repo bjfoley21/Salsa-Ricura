@@ -17,7 +17,7 @@ export default function Page() {
             <br />
             <h2 className="title">Wednesday</h2>
             <a href="https://www.dancecomplex.org/event/salsa-2-2/2025-09-08/">
-            <p>Beginner NY Salsa - 7:00-8:00pm</p>
+            <p>Beginner NY Salsa - 6:30-7:30pm</p>
             </a>
             <br />
             <h3 className="title"> Prices</h3>
